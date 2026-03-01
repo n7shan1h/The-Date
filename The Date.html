@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Day Reserved for Jiya</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Playfair+Display:wght@400;600&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(180deg, #0c0c10, #14141a);
+    color: #eae7df;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    padding: 90px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1.2s ease;
+    position: relative;
+    z-index: 2;
+}
+
+section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 3.2rem;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    color: #d4c3a3;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    color: #d4c3a3;
+}
+
+p {
+    max-width: 650px;
+    font-size: 1.1rem;
+    line-height: 1.9;
+    opacity: 0.9;
+}
+
+.divider {
+    margin: 35px 0;
+    width: 70px;
+    height: 1px;
+    background-color: #bfa97c;
+}
+
+/* Floating romantic atmosphere */
+.floating {
+    position: fixed;
+    bottom: -50px;
+    font-size: 18px;
+    opacity: 0.08;
+    animation: floatUp linear infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) translateX(0);
+        opacity: 0;
+    }
+    20% {
+        opacity: 0.12;
+    }
+    80% {
+        opacity: 0.12;
+    }
+    100% {
+        transform: translateY(-110vh) translateX(40px);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+<body>
+
+<section>
+<h1>Good Morning, Jiya ☀️</h1>
+<div class="divider"></div>
+<p>
+Today feels different.  
+Like the universe pressed pause for something important.  
+If mornings had personalities, this one would be slightly nervous…  
+because it knows it’s competing with your smile.  
+<br><br>
+I may not be there to steal your coffee ☕  
+but I might try stealing you for the day.  
+Hypothetically. Unless you say yes.
+</p>
+</section>
+
+<section>
+<h2>Activity I — Thrones & Beginnings 🐉</h2>
+<div class="divider"></div>
+<p>
+Before dragons, before wars, before betrayals…  
+there’s just us.  
+<br><br>
+You matter to me in a way that isn’t loud —  
+but steady. Intentional.  
+Watching GOT with you isn’t just a show.  
+It’s a ritual. A quiet “this is ours.”  
+And I don’t take that lightly.
+</p>
+</section>
+
+<section>
+<h2>Activity II — Just Us 🤍</h2>
+<div class="divider"></div>
+<p>
+There’s something I need to own.  
+When you were giving me your full attention,  
+mine was divided.  
+That wasn’t fair.  
+<br><br>
+You deserve presence — not background tabs.  
+I won’t dramatize it.  
+I’ll just do better.  
+Because what we’re building deserves focus.
+</p>
+</section>
+
+<section>
+<h2>Lunch Intermission 🍽️</h2>
+<div class="divider"></div>
+<p>
+Refuel. Hydrate.  
+Pretend we’re in some cozy café arguing about whether  
+Jon Snow knows nothing or everything.  
+<br><br>
+Distance exists on maps.  
+Not here.
+</p>
+</section>
+
+<section>
+<h2>Activity III — Games & A Small Mystery 🎮</h2>
+<div class="divider"></div>
+<p>
+I might have something to tell you.  
+Not urgent. Not dramatic. Just… important.  
+<br><br>
+Here’s a riddle:
+<br><br>
+It isn’t a crown, but it makes you royalty.  
+It isn’t a title, but it changes how I say your name.  
+It isn’t a quest, but it’s something I choose — fully.  
+<br><br>
+What is it?
+</p>
+</section>
+
+<section>
+<h2>Activity IV — Controlled Chaos (AU) 🎭</h2>
+<div class="divider"></div>
+<p>
+Strategic lies. Accidental betrayal.  
+Absolutely no suspicious behavior here.
+</p>
+</section>
+
+<section>
+<h2>Activity V — When It Gets Quiet 🌙</h2>
+<div class="divider"></div>
+<p>
+Jiya,  
+I don’t fall loudly.  
+I observe. I analyze. I build slowly.  
+And somewhere between our calls,  
+our silences, and the way you show up fully —  
+I realized I don’t just enjoy you.  
+I choose you.
+<br><br>
+You feel deeply. You see beyond surfaces.  
+And somehow, you see me.  
+<br><br>
+So I don’t want undefined.  
+I don’t want “almost.”  
+I want intentional. Official. Ours.
+<br><br>
+Will you be my girlfriend? 🤍
+</p>
+</section>
+
+<section>
+<h2>The Beginning ✨</h2>
+<div class="divider"></div>
+<p>
+Today was planned.  
+What comes next… we build.
+</p>
+</section>
+
+<script>
+// Floating emoji generator
+function createFloatingEmoji() {
+    const emojis = ["✨","🤍","🌙","💫"];
+    const emoji = document.createElement("div");
+    emoji.className = "floating";
+    emoji.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+    emoji.style.left = Math.random() * 100 + "vw";
+    emoji.style.animationDuration = (14 + Math.random() * 10) + "s";
+    document.body.appendChild(emoji);
+
+    setTimeout(() => {
+        emoji.remove();
+    }, 24000);
+}
+
+setInterval(createFloatingEmoji, 1800);
+
+// Scroll reveal
+const sections = document.querySelectorAll("section");
+const observer = new IntersectionObserver(entries => {
+entries.forEach(entry => {
+if(entry.isIntersecting){
+entry.target.classList.add("visible");
+}
+});
+}, { threshold: 0.2 });
+
+sections.forEach(section => {
+observer.observe(section);
+});
+</script>
+
+</body>
+</html>
